@@ -43,6 +43,7 @@ var map_init = function() {
 	});
 
 map = new L.map('map', {minZoom: 3, maxZoom: 14, zoomControl: false, drawControl:true, crs: RD).setView([52.155185136850555, 5.387434343246395], 13);
+```
 
 ## Basiskaarten PDOK
 
