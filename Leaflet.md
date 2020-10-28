@@ -71,3 +71,10 @@ map = new L.map('map', {minZoom: 3, maxZoom: 14, zoomControl: false, drawControl
 		
 	map = new L.map('map', {minZoom: 3, maxZoom: 14, zoomControl: false, drawControl:true, crs: RD, layers: [tms_hoogtekaart, tms_luchtfoto,tms_brt, tms_bgt, tms_kadastralekaart]}).setView([52.155185136850555, 5.387434343246395], 13);
 ```
+
+### GeoJSON layer
+
+```
+var geojson_layer =L.geoJson();
+
+```
