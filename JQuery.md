@@ -16,8 +16,9 @@ $( document ).ready(function() {
 });
 ```
 ### button.onclick
+```
 $(input type=button).on('click', function() {
-
+  console.log('clicked');
 });
 ```
 ### uuidv4()
