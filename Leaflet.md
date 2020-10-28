@@ -43,3 +43,30 @@ var map_init = function() {
 	});
 
 map = new L.map('map', {minZoom: 3, maxZoom: 14, zoomControl: false, drawControl:true, crs: RD).setView([52.155185136850555, 5.387434343246395], 13);
+
+## Basiskaarten PDOK
+
+```
+	tms_brt = L.tileLayer('https://geodata.nationaalgeoregister.nl/tiles/service/tms/1.0.0/brtachtergrondkaart/EPSG:28992/{z}/{x}/{y}.png', {
+		attribution: 'Basisregistratie Topografie | PDOK', tms: true, opacity: 1
+	});
+	
+	tms_bgt = L.tileLayer('https://geodata.nationaalgeoregister.nl/tiles/service/tms/1.0.0/bgtachtergrond/EPSG:28992/{z}/{x}/{y}.png', {
+		attribution: 'Basisregistratie Grootschalige Topografie | PDOK', tms: true,  opacity: 1
+	});
+
+	tms_luchtfoto = L.tileLayer('https://geodata.nationaalgeoregister.nl/luchtfoto/rgb/tms/1.0.0/2018_ortho25/EPSG:28992/{z}/{x}/{y}.png',{
+		tms: true, opacity: 0
+	});	
+	
+	tms_hoogtekaart = L.tileLayer('https://geodata.nationaalgeoregister.nl/tiles/service/tms/1.0.0/ahn1_5m/EPSG:28992/{z}/{x}/{y}.png',{
+		tms: true, opacity: 0
+	});	
+	
+	tms_kadastralekaart = L.tileLayer('https://geodata.nationaalgeoregister.nl/tiles/service/tms/1.0.0/kadastralekaartv3/EPSG:28992/{z}/{x}/{y}.png',{
+		tms: true, opacity: 0
+	});	
+	
+		
+	map = new L.map('map', {minZoom: 3, maxZoom: 14, zoomControl: false, drawControl:true, crs: RD, layers: [tms_hoogtekaart, tms_luchtfoto,tms_brt, tms_bgt, tms_kadastralekaart]}).setView([52.155185136850555, 5.387434343246395], 13);
+```
